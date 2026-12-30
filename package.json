@@ -1,0 +1,18 @@
+{
+  "name": "whatsapp-store-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp Store Bot - Member Panel",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "seed": "node src/seed.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.8",
+    "dotenv": "^16.4.5",
+    "node-telegram-bot-api": "^0.66.0",
+    "pg": "^8.13.0",
+    "pino": "^9.4.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
